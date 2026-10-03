@@ -1,0 +1,4 @@
+# No third-party packages are required.
+# The project uses only the Python standard library:
+# socket, threading, json, struct, tkinter, queue, os, uuid.
+# Python 3.9 or later is needed.
